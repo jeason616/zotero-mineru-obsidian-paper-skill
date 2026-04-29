@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zotero MinerU Obsidian Paper"
+  short_description: "Ingest Zotero papers into Obsidian via MinerU"
+  default_prompt: "Use $zotero-mineru-obsidian-paper to ingest a Zotero paper into Obsidian raw/papers and wiki notes."
+
